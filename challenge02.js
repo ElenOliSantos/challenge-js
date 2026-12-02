@@ -164,10 +164,3 @@
 //     console.log(`Seu número dobrou!! Agora é ${double}`);
 //     }
 // }
-
-//15. Rodízio de São Paulo
-
-
-
-
-    
