@@ -18,6 +18,7 @@
 
 // 7. Frete da loja virtual
 
+
 // let purchase = parseFloat(prompt("Digite o valor da compra:"))
 // let height = Number(prompt("Digite o peso do pacote (KG)"))
 
@@ -166,3 +167,7 @@
 
 //15. Rodízio de São Paulo
 
+
+
+
+    

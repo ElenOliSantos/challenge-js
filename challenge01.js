@@ -72,6 +72,7 @@
 
 // let value1 = Math.floor(change / 1)
 
+
 // console.log(`Foram usadas ${value100} notas de 100`);
 // console.log(`Foram usadas ${value50} notas de 50`);
 // console.log(`Foram usadas ${value20} notas de 20`);
@@ -98,4 +99,15 @@
 // else {
 //     console.log(`Digite um valor válido!`);
 // }
+
+
+// console.log(`Foram usadas ${value100} notas de 100`);
+// console.log(`Foram usadas ${value50} notas de 50`);
+// console.log(`Foram usadas ${value20} notas de 20`);
+// console.log(`Foram usadas ${value10} notas de 10`);
+// console.log(`Foram usadas ${value5} notas de 2`);
+// console.log(`Foram usadas ${value1} notas de 1`);
+
+
+
 
