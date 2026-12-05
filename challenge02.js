@@ -151,7 +151,7 @@
 // else if (number === null) {
 //     console.log("Operação cancelada!");
 // }
-// //Não mudou nada para o usuário
+// //Não mudou nada ao usuário. Mudaria se o código tivesse o undefined.
 
 // else {
 //     let realnumber = Number(number)
