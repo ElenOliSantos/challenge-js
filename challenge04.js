@@ -30,13 +30,22 @@
 
 //21. Escada de blocos
 
-let height = Number(prompt("Digite uma altura:"))
+// let height = Number(prompt("Digite uma altura:"))
 
-for (let s = 0; s <= height; s++) {
-    if (height > 0)
-        console.log(" ");
-    
-}
+// for (let s = height - 1; s >= 0; s--) {
+//     const hash = height - s
+//     let line = "";
 
+//     for (let i = 0; i < s; i++) {
+//         line += " ";
+//         }
+//         for (let h = 0; h < hash; h++){
+//             line += "#";
+        
+//         }
+//     console.log(line);
+// }
+
+//22. Palíndromo
 
 
