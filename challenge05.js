@@ -148,7 +148,7 @@
 //     let money = 0;
 
 //     while (money < price) {
-//         let payment = Number(prompt("Preço: R$" + price.toFixed(2) + ". Insira o dinheiro:"));
+//         let payment = Number(prompt(`Preço: R$${price.toFixed(2)}.Insira o dinheiro:`);
 //         money += payment;
 //         }
 
@@ -166,15 +166,14 @@
 //                 chocolate_stock--;
 //         }
 
-//         console.log("Produto: " + product);
-//         console.log("Troco: R$" + change.toFixed(2));
+//         console.log(`Produto: product`);
+//         console.log(`Troco: R$${change.toFixed(2)}`);
 //         } else {
 //             console.log("Produto esgotado!");
 //         }
 //     }
 // }
 
-// console.log("Faturamento total: R$" + total.toFixed(2));
-// console.log("Quantidade de vendas: " + sales);
-
+// console.log(`Faturamento total: R$${total.toFixed(2)}`);
+// console.log(`Quantidade de vendas: ${sales}`);
 
